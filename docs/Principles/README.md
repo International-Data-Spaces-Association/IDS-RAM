@@ -118,7 +118,7 @@ Represents ecosystem extensions (e.g., marketplaces, processing services, auditi
   
 ### More details  
 
-!!! tip "See also" dedicated articles on IDS-RAM capabilities [Credentials & Claims](Credentials_and_Claims.md), [Cataloging](Cataloging.md), [Contract Negotiation](Contract_Negotiation.md), [Data Transfer](Data_Transfer.md) and [Observability](Observability.md) and IDS-RAM architectural patterns for [DSGA](../Pattern/DSGA.md) and [Catalog](../Pattern/Catalogs.md)  
+!!! tip "See also" dedicated articles on IDS-RAM capabilities [Credentials & Claims](Credentials_and_Claims.md), [Cataloging](Cataloging.md), [Contract Negotiation](Contract_Negotiation.md), [Data Transfer](Data_Transfer.md) and [Observability](Observability.md) and IDS-RAM architectural patterns for [DSGA](../Pattern/DSGA.md) and [Catalog](../Pattern/Catalogs.md).  
   
 ## Mapping to technical specifications
 
