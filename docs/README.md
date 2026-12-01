@@ -8,9 +8,9 @@
 * [Front Matter](./FrontMatter.md)
 * [Focus Papers](FocusPapers/README.md)
 
-## IDS-RAM 2026-3
+## IDS-RAM 2026-4
 
-*This IDS-RAM 2026-3 edition of the IDS Reference Architecture Model (IDS-RAM) captures the latest results of key concepts and technical aspects of data spaces, including IDSA’s contributions to international standards and specifications.*
+*This IDS-RAM 2026-4 edition of the IDS Reference Architecture Model (IDS-RAM) captures the latest results of key concepts and technical aspects of data spaces, including IDSA’s contributions to international standards and specifications.*
 
 *The IDS-RAM is the main reference for implementing the ideas defined in the IDSA Rulebook. It translates governance models, data usage policies, and protocol specifications into clear logical components, defined interfaces, and consistent behavior patterns.*
 

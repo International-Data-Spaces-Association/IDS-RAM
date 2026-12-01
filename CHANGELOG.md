@@ -31,6 +31,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - none
 
+## [2026-4] - YYYY-MM-DD ##
+
+### Added ###
+
+- Illustrations for the Architectural Pattern for the Data Space Governance Authority (DSGA): a figure placing the patterns on the centralized–decentralized spectrum along the four comparison dimensions, and a figure of the central, federated and decentral alternatives (#116).
+- Illustrations for the Architectural Pattern for Catalogs: a figure placing the patterns on the centralized–decentralized spectrum, and a figure of the central, federated and decentral alternatives (#117).
+- Editable draw.io sources for all four figures in `docs/media/`.
+
+### Changed ###
+
+- This edition is labeled IDS-RAM 2026-4 in `docs/FrontMatter.md` and `docs/README.md`.
+- Added draw.io temporary and backup files and common editor files to `.gitignore`.
+
+### Removed ###
+
+- none
+
+### Deprecated ###
+
+- none
+
+### Fixed ###
+
+- none
+
+### Security ###
+
+- none
+
 ## [2026-3] - 2026-10-08 ##
 
 ### Added ###
