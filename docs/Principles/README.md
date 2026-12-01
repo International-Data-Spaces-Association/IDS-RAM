@@ -115,13 +115,13 @@ Represents ecosystem extensions (e.g., marketplaces, processing services, auditi
     Optional services are out of scope for IDS-RAM, while still relevant for the overall landscape of data spaces.  
 
 !!! tip "See also" Focus paper [Value adding services](../FocusPapers/Value-Adding_Services_in_Decentralized_Dataspaces.md)  
- 
+  
 ### More details  
 
 !!! tip "See also"  
-* Dedicated articles on IDS-RAM capabilities [Credentials & Claims](Credentials_and_Claims.md), [Cataloging](Cataloging.md), [Contract Negotiation](Contract_Negotiation.md), [Data Transfer](Data_Transfer.md) and [Observability](Observability.md)  
-* IDS-RAM architectural patterns for [DSGA](../Pattern/DSGA.md) and [Catalog](../Pattern/Catalogs.md)  
- 
+- Dedicated articles on IDS-RAM capabilities [Credentials & Claims](Credentials_and_Claims.md), [Cataloging](Cataloging.md), [Contract Negotiation](Contract_Negotiation.md), [Data Transfer](Data_Transfer.md) and [Observability](Observability.md)  
+- IDS-RAM architectural patterns for [DSGA](../Pattern/DSGA.md) and [Catalog](../Pattern/Catalogs.md)  
+  
 ## Mapping to technical specifications
 
 A mapping of the RAM capabilities to technical specifications may be found [in the article on the mapping to technical specifications](Mapping_to_Specifications.md).
