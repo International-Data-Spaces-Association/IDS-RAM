@@ -51,41 +51,41 @@ Sets the overall framework for data sharing between participants by establishing
 !!! tip "See also"
     IDSA Rulebook pages on [DSGA](https://kb.internationaldataspaces.org/external/rulebook/006_DSGA) and IDS-RAM [Architectural patterns for DSGA](../Pattern/DSGA.md).
 
-### B. [Credentials & Claims](Credentials_and_Claims.md)
+### B. Credentials & Claims
 
 Establish trust-relevant identity and attributes used throughout subsequent capabilities on the participant side. This capability is closely linked with the DCP specification.  
 
 !!! tip "See also"
-    IDSA Rulebook pages on [Trust](https://kb.internationaldataspaces.org/external/rulebook/008_Trust), [Dataspace Trust Frameworks](https://kb.internationaldataspaces.org/external/rulebook/009_Dataspace_Trust_Frameworks), [Attributes and claims](https://kb.internationaldataspaces.org/external/rulebook/104_Attributes_and_claims), [Identity](https://kb.internationaldataspaces.org/external/rulebook/107_Identity), [Decentralized onboarding](https://kb.internationaldataspaces.org/external/rulebook/140_Decentralized_Patterns_Onboarding) and working draft paper on [Identifiers in Data Spaces](https://github.com/International-Data-Spaces-Association/identity-in-data-spaces).
+    IDSA Rulebook pages on [Trust](https://kb.internationaldataspaces.org/external/rulebook/008_Trust), [Dataspace Trust Frameworks](https://kb.internationaldataspaces.org/external/rulebook/009_Dataspace_Trust_Frameworks), [Attributes and claims](https://kb.internationaldataspaces.org/external/rulebook/104_Attributes_and_claims), [Identity](https://kb.internationaldataspaces.org/external/rulebook/107_Identity), [Decentralized onboarding](https://kb.internationaldataspaces.org/external/rulebook/140_Decentralized_Patterns_Onboarding), IDS-RAM [Credentials & Claims Capability](Credentials_and_Claims.md) and working draft paper on [Identifiers in Data Spaces](https://github.com/International-Data-Spaces-Association/identity-in-data-spaces).
 
-### C. [Cataloging](Cataloging.md)
+### C. Cataloging
 
 Supports the discovery of data and services through metadata publication and controlled visibility.
 
 Cataloging capability is based on the DSP Catalog Protocol specification, which makes use of DCAT and application profiles.
 
 !!! tip "See also"
-    IDSA Rulebook page [Data Discovery Services](https://kb.internationaldataspaces.org/external/rulebook/120_DataDiscoveryServices) and IDS-RAM [Architectural patterns for Catalogs](../Pattern/Catalogs.md).
+    IDSA Rulebook page [Data Discovery Services](https://kb.internationaldataspaces.org/external/rulebook/120_DataDiscoveryServices), IDS-RAM [Cataloging Capability](Cataloging.md) and IDS-RAM [Architectural patterns for Catalogs](../Pattern/Catalogs.md).
 
-### D. [Contract Negotiation](Contract_Negotiation.md)
+### D. Contract Negotiation
 
 Formalizes rights and obligations into enforceable data sharing agreements.
 
 This capability is realized by the DSP Contract Negotiation Protocol.
 
 !!! tip "See also"
-    IDSA Rulebook page [Data Sharing](https://kb.internationaldataspaces.org/external/rulebook/110_Data_sharing).
+    IDSA Rulebook page [Data Sharing](https://kb.internationaldataspaces.org/external/rulebook/110_Data_sharing) and IDS-RAM [Contract Negotiation Capability](Contract_Negotiation.md).
 
-### E. [Control Plane](Data_Transfer.md#control-plane) & [Policy Enforcement](Data_Transfer.md#policy-enforcement)
+### E. Control Plane & Policy Enforcement
 
 Orchestrates and authorizes the execution of agreements and coordinates with data plane mechanisms using interoperable protocol bindings.
 
 The control plane part of the DSP Transfer Process Protocol and Data Plane Signaling specifications enable this capability.
 
 !!! tip "See also"
-    IDSA Rulebook pages [Data Sharing](https://kb.internationaldataspaces.org/external/rulebook/110_Data_sharing), [Planes](https://kb.internationaldataspaces.org/external/rulebook/010_Planes) and [Policies](https://kb.internationaldataspaces.org/external/rulebook/105_Policies).
+    IDSA Rulebook pages [Data Sharing](https://kb.internationaldataspaces.org/external/rulebook/110_Data_sharing), [Planes](https://kb.internationaldataspaces.org/external/rulebook/010_Planes) and [Policies](https://kb.internationaldataspaces.org/external/rulebook/105_Policies) and IDS-RAM [Data Transfer Capability](Data_Transfer.md).
 
-### F. [Data Plane](Data_Transfer.md#data-plane)
+### F. Data Plane
 
 Executes data transfer/access under the constraints of the data sharing agreement and orchestration decisions.
 
@@ -95,25 +95,32 @@ This corresponds to the data plane referred to in the DSP Transfer Process Proto
     Since actual data sharing happens outside of the data space, in a peer-to-peer manner between participants, this block is out of scope for IDS-RAM but remains part of the end-to-end story of data sharing.
 
 !!! tip "See also"
-    IDSA Rulebook pages [Data Sharing](https://kb.internationaldataspaces.org/external/rulebook/110_Data_sharing) and [Planes](https://kb.internationaldataspaces.org/external/rulebook/010_Planes).
+    IDSA Rulebook pages [Data Sharing](https://kb.internationaldataspaces.org/external/rulebook/110_Data_sharing) and [Planes](https://kb.internationaldataspaces.org/external/rulebook/010_Planes) and IDS-RAM [Data Transfer Capability](Data_Transfer.md).
 
-### G. [Observability](Observability.md)
+### G. Observability
 
 Provides evidence and accountability for actions taken during Contract negotiation, Orchestration (control plane), Data access and use (data plane). Observing actions supports trust frameworks and compliance needs without requiring centralization of data content. Observability may also provide inputs to optional services such as auditing.
 
-> For simplicity, the diagram only depicts the relationship with the Control Plane capability.
+!!! note
+    For simplicity, the diagram only depicts the relationship with the Control Plane capability.
 
 !!! tip "See also"
-    IDSA Rulebook page [Observability](https://kb.internationaldataspaces.org/external/rulebook/121_Observability) and [IDSA position paper Observability in Data Spaces](https://internationaldataspaces.org/download/51606/?tmstv=1777284023).
+    IDSA Rulebook page [Observability](https://kb.internationaldataspaces.org/external/rulebook/121_Observability), and IDS-RAM [Observability Capability](Observability.md) and [IDSA position paper Observability in Data Spaces](https://internationaldataspaces.org/download/51606/?tmstv=1777284023).
 
 ### H. Optional Services
 
 Represents ecosystem extensions (e.g., marketplaces, processing services, auditing services, escrow/confidential compute), which may be provided by participants subject to the data space governance framework. In the diagram, optional services “execute and enforce” the data plane and “provide inputs” into governance and framework elements.
 
->Optional services are out of scope for IDS-RAM, while still relevant for the overall landscape of data spaces.  
+!!! note
+    Optional services are out of scope for IDS-RAM, while still relevant for the overall landscape of data spaces.  
 
-!!! tip "See also"
-    Focus paper [Value adding services](../FocusPapers/Value-Adding_Services_in_Decentralized_Dataspaces.md)
+### More details 
+
+!!! tip "See also"  
+    * Dedicated articles on IDS-RAM capabilities [Credentials & Claims](Credentials_and_Claims.md), [Cataloging](Cataloging.md), [Contract Negotiation Capability](Contract_Negotiation.md), [Data Transfer Capability](Data_Transfer.md) and [Observability](Observability.md)  
+    * Focus paper [Value adding services](../FocusPapers/Value-Adding_Services_in_Decentralized_Dataspaces.md)  
+    * IDS-RAM architectural patterns for [DSGA](../Pattern/DSGA.md) and [Catalog](../Pattern/Catalogs.md)  
+    
 
 ## Mapping to technical specifications
 
