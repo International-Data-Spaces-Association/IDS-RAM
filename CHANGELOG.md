@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added ###
 
-- none
+- Draft Focus Paper on keeping mappings valid when a source vocabulary is revised, proposing one use case for the Semantic Interoperability paper (#121).
 
 ### Changed ###
 
